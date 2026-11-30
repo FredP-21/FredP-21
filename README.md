@@ -25,7 +25,7 @@ I connect 0→1 innovation, complex platform engineering, AI product strategy, m
 
 - 🧠 **[Enterprise AI & Agentic Product Leadership](https://fredp-21.github.io/fredericpotet/enterprise-ai-product-leadership.html)** — AI-ready foundations, semantic intelligence, agentic portfolio ownership and measured outcomes.
 - 🌊 **[Maritime Operational Intelligence](https://fredp-21.github.io/fredericpotet/maritime-operational-intelligence.html)** — Environmental compliance at sea and predictive maritime safety with edge AI.
-- 📈 **[Product Leadership — Evidence & Impact](https://fredp-21.github.io/fredericpotet/product-leadership-evidence.html)** — Eight practical examples spanning product scale, experimentation, data quality, ML platforms and agentic automation.
+- 📈 **[Product Leadership — Evidence & Impact](https://fredp-21.github.io/fredericpotet/product-leadership-evidence.html)** — Nine practical examples spanning product scale, AI outcomes, team leadership, operating models and commercial delivery.
 
 ### Research-to-product ecosystem leadership
 
