@@ -17,7 +17,7 @@ At NBCU, my product leadership has included enterprise Data & AI platform servic
 - **Physical-world scale | ~600 devices across 300 vessels.** Scaled maritime edge computing from prototype to internationally deployed operations, enabling timely vessel intelligence and better operational decisions.
 - **0→1 product innovation and adoption.** Launched the next-generation privacy-safe data collaboration platform at InfoSum and developed mobility AI and smart-infrastructure propositions focused on interoperability, connected assets and customer value.
 - **Commercialisation and enterprise sales.** Built investment cases, pricing and SaaS propositions, sales playbooks and RFI/RFP inputs across Vix, EVRYTHNG and Living PlanIT. At EVRYTHNG, contributed to a **£10m pre-sale RFP win** for analytics and supply-chain optimisation (not a claim of recognised revenue).
-- **Teams and innovation ecosystems.** Established product functions, led a **20+ person matrix team** across software, AI and hardware disciplines, and created AI/ML Labs and professional-services activities involving universities and technology partners.
+- **Teams and innovation ecosystems.** Established product functions, led **15+ direct team reports** and **20+ person matrix team** across software, AI and hardware disciplines, and created AI/ML Labs and professional-services activities involving universities and technology partners.
 
 ### How I lead products
 
