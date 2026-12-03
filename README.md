@@ -1,6 +1,6 @@
 # Frederic Potet
 
-### Senior Product Leader | Enterprise AI & Agentic Products | Cloud, Data & Edge Platforms
+### Senior Product Leader | Enterprise AI & Agentic Products | DeepTech, Cloud, Data & Edge Platforms
 
 **I turn complex technology into products that people adopt and businesses value** — accelerating access to insights, reducing operational effort and cost, improving decision-making, and opening new commercial opportunities.
 
