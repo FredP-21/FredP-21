@@ -2,49 +2,45 @@
 
 ### Senior Product Leader | Enterprise AI & Agentic Products | Cloud, Data & Edge Platforms
 
-Engineering-grounded senior product leader, former technology co-founder and scale-up builder with **20+ years of experience** creating and scaling software, AI, data and connected products.
+**I turn complex technology into products that people adopt and businesses value** — accelerating access to insights, reducing operational effort and cost, improving decision-making, and opening new commercial opportunities.
 
-I connect 0→1 innovation, complex platform engineering, AI product strategy, multidisciplinary teams and commercial outcomes. At NBCUniversal, I have defined an enterprise intelligence-layer proposition and agentic portfolio roadmap, developed AI-ready services and advanced natural-language automation for business users. My background spans **mobility, maritime, smart cities, media streaming, mobile applications, advertising and green technology**.
+An engineering-grounded product leader and technology co-founder with **20+ years of experience**, I connect 0→1 innovation with enterprise-scale delivery, business adoption and commercialisation. My experience spans media streaming, mobility, maritime, smart infrastructure, connected assets, advertising and green technology. I have built product functions and led multidisciplinary teams, aligning executives, customers, product and engineering around measurable outcomes.
 
-### What I work on
+At NBCU, my product leadership has included enterprise Data & AI platform services, an intelligence-layer proposition and an agentic product portfolio — bridging reusable technical foundations with governed self-service and real business workflows.
 
-- **Enterprise AI & agentic products** — Intelligence-layer strategy, semantic search, LLM data exploration, data-quality agents, governed automation and business adoption.
-- **AI/ML foundations** — Real-time data services, feature stores and specialist interfaces for ML engineers and data scientists.
-- **Cloud & data platforms** — Real-time streaming, data infrastructure, lakehouse architectures, governance and self-service analytics.
-- **Edge computing & industrial IoT** — Connected devices, distributed systems and edge-to-cloud products.
-- **Technical product leadership** — Engineering-rooted 0→1 creation, technology co-founding, scale-up execution and multidisciplinary product leadership.
+### Selected business impact
 
-### Selected outcomes
+- **AI adoption | Insights in minutes, not days.** Defined an enterprise intelligence-layer strategy and agentic portfolio that enabled business users to discover and explore insights across hundreds of datasets through semantic search and LLM-assisted exploration, reducing dependence on analyst tickets.
+- **Measurable AI delivery | ~40% → >70% in four weeks.** Personally built a GCP data-quality agent that identifies missing controls and proposes them through governed GitHub CI/CD workflows, accelerating rule coverage and governance.
+- **Operating-cost and workflow improvement.** Migrated data-enablement workflows from Adobe Workspace to a specialised AI agent, significantly reducing licensing costs; introduced continuous compliance monitoring and AI-assisted reporting to reduce manual effort.
+- **Global streaming and ML products.** Led real-time data and AI platform capabilities supporting Peacock, NOW and Sky/NBCU, including data pipelines and feature stores underpinning personalised consumer experiences.
+- **Physical-world scale | ~600 devices across 300 vessels.** Scaled maritime edge computing from prototype to internationally deployed operations, enabling timely vessel intelligence and better operational decisions.
+- **0→1 product innovation and adoption.** Launched the next-generation privacy-safe data collaboration platform at InfoSum and developed mobility AI and smart-infrastructure propositions focused on interoperability, connected assets and customer value.
+- **Commercialisation and enterprise sales.** Built investment cases, pricing and SaaS propositions, sales playbooks and RFI/RFP inputs across Vix, EVRYTHNG and Living PlanIT. At EVRYTHNG, contributed to a **£10m pre-sale RFP win** for analytics and supply-chain optimisation (not a claim of recognised revenue).
+- **Teams and innovation ecosystems.** Established product functions, led a **20+ person matrix team** across software, AI and hardware disciplines, and created AI/ML Labs and professional-services activities involving universities and technology partners.
 
-- Led enterprise-scale cloud data and AI platform product capabilities supporting global stakeholders across physical and digital industries.
-- Defined an **enterprise intelligence-layer proposition and agentic AI roadmap** across data exploration, enablement, quality, governance and business workflows.
-- Delivered a maritime edge computing platform deployed across approximately **600 devices** internationally.
-- Drove AI-assisted data-quality automation, increasing rule coverage from approximately **40% to over 70% in four weeks**.
+### How I lead products
 
-### Selected product experience
+Start with the customer problem and commercial value; validate with users early; build reusable, secure platform capabilities; measure **adoption, productivity, quality and operational impact**; and give teams the clarity and ownership to take products from strategy into sustained use.
 
-- 🧠 **[Enterprise AI & Agentic Product Leadership](https://fredp-21.github.io/fredericpotet/enterprise-ai-product-leadership.html)** — AI-ready foundations, semantic intelligence, agentic portfolio ownership and measured outcomes.
-- 🌊 **[Maritime Operational Intelligence](https://fredp-21.github.io/fredericpotet/maritime-operational-intelligence.html)** — Environmental compliance at sea and predictive maritime safety with edge AI.
-- 📈 **[Product Leadership — Evidence & Impact](https://fredp-21.github.io/fredericpotet/product-leadership-evidence.html)** — Nine practical examples spanning product scale, AI outcomes, team leadership, operating models and commercial delivery.
+### Explore selected product experience
 
-### Research-to-product ecosystem leadership
-
-At Vix Technology, created professional-services and **AI/ML Labs** activities engaging universities across the US, Canada, UK and Europe alongside leading data-service providers, complementing Data & AI product strategy and commercial propositions. [Read the case study](https://fredp-21.github.io/fredericpotet/research-to-product-partnerships.html).
-
-### Product-led commercialisation
-
-At **Vix Technology, EVRYTHNG and Living PlanIT**, contributed product expertise to prospect engagement, enterprise RFI/RFP tendering, sales collateral and commercial propositions — helping connect platform capabilities to customer and business value. [Explore the case study](https://fredp-21.github.io/fredericpotet/product-led-commercialisation.html).
+- 🧠 **[Enterprise AI & Agentic Product Leadership](https://fredp-21.github.io/fredericpotet/enterprise-ai-product-leadership.html)** — From AI-ready foundations and semantic discovery to adopted agentic workflows, faster access to insights and operational efficiency.
+- 🌊 **[Maritime Operational Intelligence](https://fredp-21.github.io/fredericpotet/maritime-operational-intelligence.html)** — Edge AI and connected-vessel services supporting compliance, proactive safety and operational decisions.
+- 📈 **[Product Leadership — Evidence & Impact](https://fredp-21.github.io/fredericpotet/product-leadership-evidence.html)** — Nine detailed examples of product adoption, measurable impact, team leadership, operating-model change and commercial delivery.
+- 🔬 **[Research-to-Product Partnerships](https://fredp-21.github.io/fredericpotet/research-to-product-partnerships.html)** — AI/ML Labs, universities and data-service partnerships connected to product propositions and commercial strategy.
+- 🤝 **[Product-led Commercialisation & Sales Enablement](https://fredp-21.github.io/fredericpotet/product-led-commercialisation.html)** — Prospect engagement, RFI/RFP contributions, enterprise propositions and sales support across Vix, EVRYTHNG and Living PlanIT.
 
 ### Areas of interest
 
-Industrial AI · Intelligent connected systems · Edge AI · Robotics · Quantum-inspired optimisation
+Enterprise AI · Industrial and physical AI · Intelligent connected systems · Edge computing · Robotics · Quantum-inspired optimisation
 
 ### Explore and connect
 
-- 🌐 **[Professional website](https://fredp-21.github.io/fredericpotet/)** — Experience, expertise and career achievements
+- 🌐 **[Professional portfolio](https://fredp-21.github.io/fredericpotet/)** — Career overview and case studies
 - 📝 **[Structured Markdown profile](https://github.com/FredP-21/fredericpotet/blob/main/profile.md)** — Machine-readable professional summary
-- 💼 **[LinkedIn](https://www.linkedin.com/in/potetfrederic/)** — Career history and professional networking
+- 💼 **[LinkedIn](https://www.linkedin.com/in/potetfrederic/)** — Experience and professional networking
 
 ---
 
-*My focus is technical product leadership and product outcomes, rather than a software engineering portfolio.*
+*Product strategy, adoption and commercial outcomes — grounded in technical understanding and hands-on delivery.*
